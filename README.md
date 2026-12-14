@@ -1,2 +1,2 @@
 # padosi-game
-Padosi Multiplayer - privacy policy and support pages
+Padosi: The Game - privacy policy and support pages
